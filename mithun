@@ -1,0 +1,150 @@
+Description
+                    
+                    
+Objective:To work with abstract class.Concept Explanation:Abstraction in object-oriented programming hides complex details, showing only essential features. Abstract classes and methods act as blueprints and placeholders for subclasses to provide their own implementations. This promotes code reuse and modularity.Concept Implementation:Customer class holds customer details like ID, name, and mobile number. MusicalInstrument, an abstract class, defines instrument attributes and a calculateTotalBill() method. StringInstrument, a subclass, adds string-specific attributes and customizes calculateTotalBill(). UserInterface manages user input, creates Customer and StringInstrument objects, and calculates the total bill.Scenario:As an entrepreneur, you've always wanted to follow your ambition of opening a musical instrument business. In today's e-commerce-dominated world, you want to create an e-commerce application for your beloved. At the start of your firm, you plan to sell just string instruments, especially guitars.
+So, you approach a software developer to help you with the required assistance.
+
+You are provided with a public-class Customer with the following private attributes:
+        int  customerId
+        String customerName
+        long mobileNumber
+The appropriate public getter and setter methods, along with the constructor, are provided in the code template.
+Write an abstract public class MusicalInstrument with the following protected attributes:
+        int instrumentId
+
+ String instrumentName
+
+ String instrumentType
+ double price
+ Customer customerObj
+Uncomment the public getters and setters provided in the template.
+
+Write a public five-argument constructor with arguments - instrumentId, instrumentName, instrumentType, price and customerObj.
+ Make public double calculateTotalBill() method as abstract in MusicalInstrument class.
+Write a public class StringInstrument with the following private attribute: 
+          int numberOfStrings
+          String stringMaterial
+Uncomment the public getters and setters provided in the template.
+
+
+
+Make StringInstrument class to inherit the MusicalInstrument class.
+Write a public seven argument constructor with arguments - instrumentId, instrumentName, instrumentType, price, customerObj, numberOfStrings, and stringMaterial.
+
+Implement the abstract method as follows,
+public double calculateTotalBill() -- This method should return the calculated total bill value if stringMaterial (case-insensitive)is one of the values listed below; otherwise, return -1.
+
+
+
+stringMaterial "Nylon", price per string is 15.
+stringMaterial "Steel", price per string is 20.
+
+
+
+
+The total bill is calculated as follows:
+Total Bill = price + (price per string* numberOfStrings)
+
+In this method, also check if the price is greater than 20000, perform a 30% discount. Subtract the discount from the total Bill, After calculating the final total bill (whether discounted or not), update the price attribute by calling setPrice() method with the calculated total bill value, then return the total bill. Otherwise, no discounts will be provided.
+the value after discount is calculated as follows:
+Value after discount= totalBill - (totalBill * 0.30)   
+
+Create a public class UserInterface with the main method. This class should handle all user inputs (inputs are colon separated), create the necessary objects, invoke the appropriate methods, and display the final output exactly as specified in sample output. If the calculateTotalBill() method returns -1, the program must print "Invalid Input".
+
+Note: 
+All class, methods need to be declared as public.
+
+In the Sample Input / Output provided, the highlighted text in bold corresponds to the input given by the user, and the rest of the text represents the output. 
+Ensure to follow the object-oriented specifications provided in the question description. 
+Ensure to provide the names for classes, attributes, and methods as specified in the question description. 
+Adhere to the code template, if provided 
+Please do not use System.exit(0); to terminate the program.
+
+
+
+Sample Input / Output 1
+
+
+Enter the Customer Details
+2468:John:9988665544
+Enter the musical Instrument Details
+9101:ElectricGuitar:StringInstrument:25000:6:Steel
+You have a discount! and your Total Bill is 17584.0
+
+
+
+Sample Input / Output 2
+
+
+Enter the Customer Details
+1234:Alice:9876543210
+Enter the musical Instrument Details
+5678:AcousticGuitar:StringInstrument:15000:5:Nylon
+Total Bill is 15075.0
+
+Sample Input / Output 3
+
+
+
+Enter the Customer Details
+1357:Emma:9551234567
+Enter the musical Instrument Details
+2468:ClassicalGuitar:StringInstrument:18000:4:Chromium
+Invalid Input
+
+
+
+
+
+
+
+
+
+
+
+
+                                    
+                
+                
+                                        
+                            
+                            
+                            
+                                
+                                
+                            
+                        
+                    
+                            
+                            
+                            
+                                
+                                
+                            
+                        
+                    
+
+                
+                
+                                    
+                    INCLUDE_URI = "../editor/noVNC/include/";
+                    Util.load_scripts(["webutil.js", "base64.js", "websock.js", "des.js",
+                        "keysymdef.js", "keyboard.js", "input.js", "display.js",
+                        "jsunzip.js", "rfb.js", "keysym.js"
+                    ]);
+                    $JQVPL(document).ready(function() {
+                        $JQVPL("#page-footer").hide();
+                        vpl_ide = new VPL_IDE('vplide', {"id":17412,"restrictededitor":false,"plangs":"","save":true,"run":true,"debug":false,"evaluate":true,"saveenabled":true,"pingtime":"300","manage_files":"false","AIeval":"0","AIevalmodel":null,"resetsubmission":true,"mandatedefaulteditor":false,"uploadsolution":false,"freeze_multilang":0,"frozen_plang":"","freeze_multilang_modal_title":"Select your programming language","freeze_multilang_modal_body":"Please select the programming language you want to use for this activity.","freeze_multilang_modal_note":"Note: Once confirmed, the selected programming language cannot be changed.","freeze_multilang_confirm":"Confirm","freeze_multilang_saving":"Saving...","freeze_multilang_select_error":"Please select a language.","freeze_multilang_select_label":"Language:","freeze_multilang_select_default":"-- Select language --","example":false,"comments":true,"ajaxurl":"edit.json.php?id=17412&userid=65391&action=","download":"..\/views\/downloadsubmission.php?id=17412&userid=65391","htmlconfig":0,"resetfiles":true,"maxfiles":4,"minfiles":4,"saved":true,"actualuserid":"65391","vpl_name":"Mythic Rhythms","vpl_description":"<?xml encoding=\"utf-8\" ?>\n<?xml encoding=\"utf-8\" ?><?xml encoding=\"utf-8\" ?><?xml encoding=\"utf-8\" ?><div class=\"no-overflow\"><h3><br><\/h3><p><\/p><\/div><?xml encoding=\"utf-8\" ?><div class=\"no-overflow\"><p><\/p><p><strong>Objective:<\/strong><br><\/p><p><span><\/span><\/p><p><span>To work with abstract class.<\/span><\/p><p><span><strong>Concept Explanation:<\/strong><\/span><\/p><p><span><span>Abstraction in object-oriented programming hides complex details, showing only essential features. Abstract classes and methods act as blueprints and placeholders for subclasses to provide their own implementations. This promotes code reuse and modularity.<br><\/span><\/span><\/p><p><span><strong>Concept Implementation:<\/strong><\/span><\/p><p>Customer class holds customer details like ID, name, and mobile number. <i>MusicalInstrument<\/i>, an abstract class, defines instrument attributes and a <i>calculateTotalBill()<\/i> method. <i>StringInstrument<\/i>, a subclass, adds string-specific attributes and customizes <i>calculateTotalBill<\/i>(). <i>UserInterface <\/i>manages user input, creates Customer and <i>StringInstrument <\/i>objects, and calculates the total bill.<br><\/p><p style=\"font-weight:bold;\"><strong>Scenario:<\/strong><\/p><p><\/p><p><\/p><p><\/p><p>As an entrepreneur, you've always wanted to follow your ambition of opening a musical instrument business. In today's e-commerce-dominated world, you want to create an e-commerce application for your beloved. At the start of your firm, you plan to sell just string instruments, especially guitars.<\/p>\n<p>So, you approach a software developer to help you with the required assistance.<\/p>\n<p><\/p>\n<p>You are provided with a public-class <strong>C<\/strong><strong>ustomer <\/strong>with the following private attributes:<\/p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;<i> int&nbsp; customerId<br><\/i><\/p>\n<p><i>&nbsp; &nbsp; &nbsp; &nbsp; String customerName<br><\/i><\/p>\n<p><i>&nbsp; &nbsp; &nbsp; &nbsp; long mobileNumber<\/i><\/p>\n<p><strong>The appropriate public getter and setter methods, along with the constructor, are provided in the code template.<\/strong><\/p>\n<p>Write an abstract public class <strong>MusicalInstrument <\/strong>with the following&nbsp;protected attributes:<\/p>\n<p>&nbsp; &nbsp; <i>&nbsp; &nbsp; int instrumentId<\/i><\/p>\n<p><\/p>\n<p><i> String instrumentName<\/i><\/p>\n<p><\/p>\n<p><i> String instrumentType<\/i><\/p>\n<p><i> double price<\/i><\/p>\n<p><i> Customer customerObj<\/i><\/p>\n<p>Uncomment the public getters and setters provided in the template.<br><\/p>\n<p><\/p>\n<p>Write a public five-argument constructor with arguments -<i> instrumentId, instrumentName,&nbsp;instrumentType, price and customerObj.<\/i><\/p>\n<p>&nbsp;Make&nbsp;<strong><i>public double calculateTotalBill()<\/i><\/strong>&nbsp;method as abstract in&nbsp;<strong>MusicalInstrument <\/strong>class<strong>.<\/strong><\/p>\n<p>Write a public class <strong><i>StringInstrument<\/i><\/strong> with the following&nbsp;private attribute:&nbsp;<\/p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<i> int numberOfStrings<\/i><\/p>\n<p><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; String stringMaterial<\/i><\/p>\n<p>Uncomment the public getters and setters provided in the template.<\/p>\n<p><\/p>\n<p><\/p>\n<p><\/p>\n<p>Make <strong><i>StringInstrument<\/i><\/strong>&nbsp;class to inherit the <strong>MusicalInstrument&nbsp;<\/strong>class.<\/p>\n<p>Write a public seven argument constructor with arguments - <i>instrumentId, instrumentName,&nbsp;instrumentType, price, customerObj, numberOfStrings, and stringMaterial.<\/i><\/p>\n<p><\/p>\n<p>Implement&nbsp;the&nbsp;abstract method&nbsp;as follows,<\/p>\n<p><strong>public double calculateTotalBill() --<\/strong> This method should return the calculated total bill value if <strong><i>stringMaterial<\/i><\/strong> (<strong><i>case-insensitive<\/i><\/strong>)is one of the values listed below; otherwise, return -1.<\/p>\n<p><\/p>\n<p><\/p>\n<ul>\n<li>stringMaterial<strong>&nbsp;<\/strong>\"<strong><i>Nylon<\/i><\/strong>\",<strong>&nbsp;<\/strong>price per string is 15.<\/li>\n<li>stringMaterial \"<strong><i>Steel<\/i><\/strong>\", price per string is 20.<\/li>\n<\/ul>\n<p><\/p>\n<p><\/p>\n<p><\/p>\n<p>The total bill is calculated as follows:<\/p>\n<p><strong><i>Total Bill = price + (price per string* numberOfStrings)<\/i><\/strong><\/p>\n<p><\/p>\n<p>In this method, also check if the price is greater than 20000, perform a 30% discount. Subtract the discount from the total Bill, After calculating the final total bill (whether discounted or not), update the price attribute by calling setPrice() method with the calculated total bill value, then return the total bill. Otherwise, no discounts will be provided.<\/p>\n<p>the value after discount is calculated as follows:<\/p>\n<p><strong><i>Value after discount<\/i><\/strong><strong><i>= totalBill - (totalBill * 0.30)&nbsp; &nbsp;<\/i><\/strong><\/p>\n<p><\/p>\n<p>Create a public class <strong>UserInterface <\/strong>with the main method. This class should handle all user inputs (inputs are colon separated), create the necessary objects, invoke the appropriate methods, and display the final output exactly as specified in sample output. If the <strong>calculateTotalBill<\/strong>() method returns -1, the program must print \"<strong>Invalid Input<\/strong>\".<\/p>\n<p><\/p>\n<p><strong><span lang=\"en-us\" xml:lang=\"en-us\">Note:<\/span>&nbsp;<\/strong><\/p>\n<p><strong>All class, methods need to be declared as public.<br><\/strong><\/p>\n<ul>\n<li><span lang=\"en-us\" xml:lang=\"en-us\">In the Sample Input \/ Output provided, the highlighted text in bold corresponds to the input given by the user, and the rest of the text represents the output.<\/span>&nbsp;<\/li>\n<li><span lang=\"en-us\" xml:lang=\"en-us\">Ensure to follow the object-oriented specifications provided in the question description.<\/span>&nbsp;<\/li>\n<li><span lang=\"en-us\" xml:lang=\"en-us\">Ensure to provide the names for classes, attributes, and methods as specified in the question description.<\/span>&nbsp;<\/li>\n<li><span lang=\"en-us\" xml:lang=\"en-us\">Adhere to the code template, if provided<\/span>&nbsp;<\/li>\n<li><strong>Please do not use System.exit(0); to terminate the program.<\/strong><\/li>\n<\/ul>\n<p><br><br><\/p>\n<p><\/p>\n<p><strong>Sample Input \/ Output 1<br><br><\/strong><\/p>\n<div>\n<div>\n<p>Enter the Customer Details<\/p>\n<p><strong>2468:John:9988665544<\/strong><\/p>\n<p>Enter the musical Instrument Details<\/p>\n<p><strong>9101:ElectricGuitar:StringInstrument:25000:6:Steel<\/strong><\/p>\n<p>You have a discount! and your Total Bill is 17584.0<\/p>\n<p><\/p>\n<\/div>\n<\/div>\n<p><br><strong>Sample Input \/ Output 2<\/strong><br><br><\/p>\n<div>\n<div>\n<p>Enter the Customer Details<\/p>\n<p><strong>1234:Alice:9876543210<\/strong><\/p>\n<p>Enter the musical Instrument Details<\/p>\n<p><strong>5678:AcousticGuitar:StringInstrument:15000:5:Nylon<\/strong><\/p>\n<p>Total Bill is 15075.0<\/p>\n<p><\/p>\n<p><strong>Sample Input \/ Output 3<\/strong><\/p>\n<p><\/p>\n<div>\n<div>\n<p>Enter the Customer Details<\/p>\n<p><strong>1357:Emma:9551234567<\/strong><\/p>\n<p>Enter the musical Instrument Details<\/p>\n<p><strong>2468:ClassicalGuitar:StringInstrument:18000:4:Chromium<\/strong><\/p>\n<p>Invalid Input<\/p>\n<\/div>\n<\/div>\n<p><\/p>\n<\/div>\n<\/div>\n<p><\/p>\n<p><\/p>\n<p><\/p>\n<p><\/p><br><p><\/p><p><\/p><p><\/p><\/div>\n<?xml encoding=\"utf-8\" ?>\n","page_header":"\n            <div class=\"page-layout-header learner-header\">\n                <div class=\"header-content\">\n                    <h5 class=\"page-header-back mb-0\" data-toggle=\"tooltip\" data-placement=\"left\" title=\"Back to Java programming with Datastructures Algorithm\">\n                        <a href=\"https:\/\/cognizant.tekstac.com\/course\/view.php?id=1333&amp;cmid=17412\" class=\"prev-page-url\">\n                            <svg fill=\"black\" height=\"15px\" width=\"15px\" version=\"1.1\" id=\"page-header-back-svg\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" viewBox=\"0 60 511.955 511.955\" xml:space=\"preserve\">\n                                <g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"><\/g>\n                                <g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/g>\n                                <g id=\"SVGRepo_iconCarrier\">\n                                    <g>\n                                        <g>\n                                            <path d=\"M511.813,254.103c-0.96-5.227-5.653-8.853-10.88-8.853H36.293l195.2-195.093c4.053-4.267,3.947-10.987-0.213-15.04 c-4.16-3.947-10.667-3.947-14.827,0L3.12,248.45c-4.16,4.16-4.16,10.88,0,15.04l213.333,213.333 c4.267,4.053,10.987,3.947,15.04-0.213c3.947-4.16,3.947-10.667,0-14.827l-195.2-195.2h464.96 C507.76,266.583,512.88,260.717,511.813,254.103z\"><\/path>\n                                        <\/g>\n                                    <\/g>\n                                <\/g>\n                            <\/svg>\n                        <\/a>\n                        <span class=\"page-header-text ml-2\">Mythic Rhythms<\/span>\n                   Back\n                        <\/h5>\n                <\/div>\n            <\/div>\n            <div class=\"page-layout-header common-header\">\n                <div class=\"header-content\">\n                    <h5 class=\"page-header-back mb-0\" data-toggle=\"tooltip\" data-placement=\"left\" title=\"Back to Java programming with Datastructures Algorithm\">\n                        <a href=\"https:\/\/cognizant.tekstac.com\/course\/view.php?id=1333&amp;cmid=17412\" class=\"prev-page-url\">\n                            <svg fill=\"black\" height=\"20px\" width=\"20px\" version=\"1.1\" id=\"page-header-back-svg\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" viewBox=\"0 60 511.955 511.955\" xml:space=\"preserve\">\n                                <g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"><\/g>\n                                <g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/g>\n                                <g id=\"SVGRepo_iconCarrier\">\n                                    <g>\n                                        <g>\n                                            <path d=\"M511.813,254.103c-0.96-5.227-5.653-8.853-10.88-8.853H36.293l195.2-195.093c4.053-4.267,3.947-10.987-0.213-15.04 c-4.16-3.947-10.667-3.947-14.827,0L3.12,248.45c-4.16,4.16-4.16,10.88,0,15.04l213.333,213.333 c4.267,4.053,10.987,3.947,15.04-0.213c3.947-4.16,3.947-10.667,0-14.827l-195.2-195.2h464.96 C507.76,266.583,512.88,260.717,511.813,254.103z\"><\/path>\n                                        <\/g>\n                                    <\/g>\n                                <\/g>\n                            <\/svg>\n                        <\/a>\n                       \n                  Back\n                        <\/h5>\n\n                          <span class=\"page-header-text ml-2\" data-toggle=\"tooltip\" data-placement=\"right\" title=\"Mythic Rhythms\">Mythic Rhythms<\/span>\n                <\/div>\n            <\/div>\n\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n\n    var headers = document.querySelectorAll(\".page-header-back\");\n    if (!headers.length) return;\n\n    headers.forEach(function (header) {\n        header.addEventListener(\"click\", function (e) {\n\n            \/\/ Allow default click if anchor itself is clicked\n            if (e.target.closest(\"a.prev-page-url\")) {\n                return;\n            }\n\n            \/\/ Find anchor inside THIS header\n            var link = header.querySelector(\"a.prev-page-url\");\n            if (link && link.href) {\n                window.location.href = link.href;\n            }\n        });\n    });\n\n});\n<\/script>","nginxconfig":null,"editortype":"default","evaltype":"0","theiaworkspace":"","maxevalrestrict":"0","aitemplate":0,"editorurl":"","showgrade":true,"showfeedback":true,"tekstacurl":"https:\/\/cognizant.tekstac.com","restrictedtheiaeditor":"0","theiainfralab":"0","alloweditor":"0","allowdesktop":"0","technologyname":"","hide_timer":false,"showseleniumbrowserlink":0,"seleniumlocalevaluation":0,"progressivemessagedelay1":4000,"progressivemessagedelay2":8000,"lastmessagedelay":5000,"completionmessagedelay":1500,"evaluationmessagedelay":1500,"browserlinkdelay":3000,"passfactor":1,"showtokens":0,"islearner":true,"maxexeprocesses":-1,"evalajaxurl":"https:\/\/cognizant.tekstac.com\/mod\/vpl\/forms\/edit.json.php","theiavplexecution":0,"isstudent":true,"theiaautosave":0,"autosave_interval":0,"dont_show_input":false,"editorview":true,"i18n":{"about":"About","acceptcertificates":"Accept self signed certificates","acceptcertificatesnote":"<p>You are using an encrypted connection.<p\/>\n<p>To use an encrypted connection with the execution servers it is required you accept its certificates.<\/p>\n<p>If you have problems with this process, you can try to use a http (unencrypted) connection or other browser.<\/p>\n<p>Please, click on the following links (server #) and accept the offered certificate.<\/p>","binaryfile":"Binary files","browserupdate":"Please update your browser to the last version<br \/>or use another that supports Websocket.","changesNotSaved":"Changes have not been saved","clipboard":"Clipboard","comments":"Result description","compilation":"Compilation","connected":"connected","connecting":"connecting","connection_closed":"connection closed","connection_fail":"connection fail","console":"Console","copy":"Copy","create_new_file":"Create a new file","cut":"Cut","debug":"Debug","debugging":"Debugging","delete":"Delete","deleteAll":"Delete All","delete_file_fq":"Are you sure you want to delete '{$a}' file?","delete_file_all":"Are you sure you want to delete all files?","delete_file_q":"Delete file?","download":"Download","edit":"Code editor","evaluate":"Evaluate","evaluate_ai":"Evaluate","evaluating":"Evaluating","execution":"Execution","getjails":"Get execution servers","file":"File","filelist":"File list","outline":"Outline","filenotadded":"File has not been added","filenotdeleted":"The '{$a}' file has NOT been deleted","filenotrenamed":"The '{$a}' file has NOT been renamed","find":"Find","find_replace":"Find\/Replace","fullscreen":"Fullscreen","incorrect_file_name":"Incorrect file name","keyboard":"Keyboard","maxfilesexceeded":"Maximum number of files exceeded","new":"New","next":"Next","load":"Load","loading":"Loading","options":"Options","outofmemory":"Out of memory","paste":"Paste","print":"Print","redo":"Redo","regularscreen":"Regular screen","rename":"Rename","rename_file":"Rename file","resetfiles":"Reset files","retrieve":"Retrieve results","run":"Run","running":"Running","save":"Save","saving":"Saving","select_all":"Select all","shortcuts":"Keyboard shortcuts","submit":"Submit","resetsubmission":"Reset submission","uploadsolution":"Upload Solution","submiting":"Submiting","sureresetfiles":"Do you want to lost all your work and reset the files to its original state?","timeleft":"Time left","timeout":"Timeout","undo":"Undo","conn_issue":"Could not connect to server. Your firewall is probably blocking the connection. Please contact your Administrator.","getS3url":"Run","getZipFileS3url":"Deploying","run_alert":"Deploying the application. Please wait for a few seconds...","execute_html":"Run","popup_alert":"Popup Alert","description":"Description","terminal_runing":"Terminal is running","terminal_runing_evaluate":"The terminal will run once done, after clicking Evaluate.","evaluate_runing":"Evaluate is running","evaluate_runing_terminal":"Evaluate is running once it is done, after clicking Run.","browser":"Open Browser","openbrowserlink":"Click <strong><em>Open Browser<\/em><\/strong> to view the browser actions","cancel":"Cancel","closebuttontitle":"Close","error":"Error","import":"Import","modified":"Modified","notice":"Notice","ok":"OK","required":"Required","sort":"Sort","warning":"Warning","close":"Close"}});
+                        $JQVPL("head").append('<meta name="viewport" content="initial-scale=1">');
+                        $JQVPL("head").append('<meta name="viewport" width="device-width">');
+                    });
+                
+                          timeleft
+                
+                                            
+                            File list
+                            
+                        
+                        
+                            
+                                
